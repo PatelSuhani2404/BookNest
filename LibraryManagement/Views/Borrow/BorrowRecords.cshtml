@@ -1,0 +1,26 @@
+﻿@model List<Borrow>
+
+<h2 class="mb-4">Borrow Records</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>User</th>
+            <th>Book</th>
+            <th>Borrow Date</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.UserId</td>
+                <td>@item.Book.Title</td>
+                <td>@item.BorrowDate.ToShortDateString()</td>
+            </tr>
+        }
+
+    </tbody>
+</table>

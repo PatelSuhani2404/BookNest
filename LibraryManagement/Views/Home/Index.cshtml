@@ -1,0 +1,363 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+    .hero {
+        background: linear-gradient(135deg,#4e73df,#1cc88a);
+        color: white;
+        padding: 100px 0;
+        text-align: center;
+    }
+
+    .feature-box {
+        padding: 30px;
+        border-radius: 10px;
+        background: white;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        height: 200px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+</style>
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+    <div class="container">
+
+        <h1 class="display-4">Welcome to <b> BookNest </b></h1>
+
+        <p class="lead">
+            A Cozy Place Where Books and Readers Connect.
+        </p>
+
+        <a class="btn btn-outline-light btn-lg me-2"
+           asp-controller="Books"
+           asp-action="Index">
+            Browse Books
+        </a>
+
+        <a class="btn btn-outline-light btn-lg"
+           asp-area="Identity"
+           asp-page="/Account/Register">
+            Join Now
+        </a>
+
+    </div>
+
+</div>
+
+<div class="container section">
+
+    <h2 class="text-center mb-5">Popular Books</h2>
+
+    <div class="row">
+
+        <div class="col-md-3">
+            <div class="card shadow">
+                <img src="~/Images/books/Cri-Th-2.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6>Thirteen</h6>
+                    <p class="text-muted">Steve Cavanagh</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow">
+                <img src="~/Images/books/Buis-1.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6>Rich Dad Poor Dad</h6>
+                    <p class="text-muted">Robert Kiyosaki</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow">
+                <img src="~/Images/books/Ent-2.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6>Fantastic Beasts </h6>
+                    <p class="text-muted">JK Rowling</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow">
+                <img src="~/Images/books/Hel-1.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6>Big Little Lies</h6>
+                    <p class="text-muted">Liane Moriarty</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+@* <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+    </div>
+
+    <!-- Carousel Images -->
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="@Url.Content("~/Images/books/Buis-1.jpg")"
+                 class="d-block mx-auto"
+                 style="height:400px; object-fit:cover;">
+        </div>
+
+        <div class="carousel-item">
+            <img src="@Url.Content("~/Images/books/Hel-1.jpg")"
+                 class="d-block mx-auto"
+                 style="height:400px; object-fit:cover;">
+        </div>
+
+        <div class="carousel-item">
+            <img src="@Url.Content("~/Images/books/Cri-Th-1.jpg")"
+                 class="d-block mx-auto"
+                 style="height:400px; object-fit:cover;">
+        </div>
+
+        <div class="carousel-item">
+            <img src="@Url.Content("~/Images/books/book-1.jpg")"
+                 class="d-block mx-auto"
+                 style="height:400px; object-fit:cover;">
+        </div>
+
+    </div>
+
+    <!-- Previous Button -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <!-- Next Button -->
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div> *@
+
+
+<!-- FEATURES -->
+
+<div class="container section">
+
+    <div class="row text-center">
+
+        <div class="col-md-4">
+
+            <div class="feature-box">
+
+                <h4>📚 Large Collection</h4>
+
+                <p>
+                    Explore a wide variety of books from different genres.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="feature-box">
+
+                <h4>⚡ Easy Borrow</h4>
+
+                <p>
+                    Borrow books instantly with just one click.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="feature-box">
+
+                <h4>👤 Personal Library</h4>
+
+                <p>
+                    Track all your borrowed books in your personal dashboard.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="bg-light section">
+
+    <div class="container text-center">
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <h2>1000+</h2>
+                <p>Books Available</p>
+            </div>
+
+            <div class="col-md-4">
+                <h2>500+</h2>
+                <p>Active Users</p>
+            </div>
+
+            <div class="col-md-4">
+                <h2>2000+</h2>
+                <p>Books Borrowed</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- CALL TO ACTION -->
+@if (!User.Identity.IsAuthenticated)
+{
+    <div class="container section text-center">
+
+        <h2>Start Reading Today</h2>
+
+        <p class="mb-4">
+            Create an account and access thousands of books instantly.
+        </p>
+
+        <a class="btn btn-success btn-lg"
+           asp-area="Identity"
+           asp-page="/Account/Register">
+            Create Account
+        </a>
+
+    </div>
+}
+
+<div class="container section">
+
+    <div class="row align-items-center">
+
+        <div class="col-md-6">
+
+            <h2>About Our Library</h2>
+
+            <p>
+                Our Online Library System allows students and readers to browse,
+                borrow and manage books easily from anywhere.
+            </p>
+
+            <p>
+                The system provides a simple interface for users and a powerful
+                dashboard for administrators to manage the collection.
+            </p>
+
+        </div>
+
+        <div class="col-md-6">
+
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+                 class="img-fluid rounded">
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<footer class="bg-dark text-light mt-5">
+
+    <div class="container py-4">
+
+        <div class="row">
+
+            <!-- About -->
+
+            <div class="col-md-4">
+                <h5>Online Library</h5>
+                <p>
+                    A modern online library system where users can browse,
+                    borrow, and manage books easily.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+
+            <div class="col-md-4">
+                <h5>Quick Links</h5>
+
+                <ul class="list-unstyled">
+
+                    <li>
+                        <a class="text-light text-decoration-none"
+                           asp-controller="Home"
+                           asp-action="Index">Home</a>
+                    </li>
+
+                    <li>
+                        <a class="text-light text-decoration-none"
+                           asp-controller="Books"
+                           asp-action="Index">Books</a>
+                    </li>
+
+                    <li>
+                        <a class="text-light text-decoration-none"
+                           asp-controller="Borrow"
+                           asp-action="MyBooks">My Books</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact -->
+
+            <div class="col-md-4">
+                <h5>Contact</h5>
+
+                <p>Email: support@onlinelibrary.com</p>
+                <p>Phone: +91 9876543210</p>
+                <p>Location: India</p>
+
+            </div>
+
+        </div>
+
+        <hr class="bg-light">
+
+        <div class="text-center">
+
+            <p class="mb-0">
+                © 2026 Online Library System | All Rights Reserved
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>

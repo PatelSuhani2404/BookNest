@@ -1,0 +1,44 @@
+﻿@model List<Borrow>
+
+<h2 class="mb-4">My Borrowed Books</h2>
+
+<div class="row">
+
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 mb-4">
+
+            <div class="card shadow h-100">
+
+                <img src="@item.Book.ImageUrl"
+                     class="card-img-top"
+                     style="height:250px; object-fit:cover;" />
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        @item.Book.Title
+                    </h5>
+
+                    <p class="card-text">
+                        Author: @item.Book.Author
+                    </p>
+
+                    <p class="text-muted">
+                        Borrowed: @item.BorrowDate.ToShortDateString()
+                    </p>
+
+                        <a asp-action="ReturnBook"
+                           asp-route-id="@item.Id"
+                           class="btn btn-danger">
+                            Return
+                        </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>
